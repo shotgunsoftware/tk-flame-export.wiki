@@ -4,6 +4,9 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.3.1
+Better separation between ui and logic.
+
+# v0.3.1
 Added export summary.
 
 # v0.3.0
