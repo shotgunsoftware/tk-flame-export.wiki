@@ -10,3 +10,5 @@ This resolves a couple of smaller issues that were found in previous (pre-1.0) v
 - Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
 - Fixed issues with PySide when running jobs on the backburner queue.
 
+
+
