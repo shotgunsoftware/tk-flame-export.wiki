@@ -4,7 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.0
-First official cut of the Flame exporter.
+First official version of the Flame exporter.
+
+This resolves a couple of smaller issues:
+- Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
+- Fixed issues with PySide when running jobs on the backburner queue.
 
 # v0.3.2
 Better separation between ui and logic.
