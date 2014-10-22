@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+First official cut of the Flame exporter.
+
 # v0.3.2
 Better separation between ui and logic.
 
@@ -10,7 +13,7 @@ Better separation between ui and logic.
 Added export summary.
 
 # v0.3.0
-Added export presets. This change breaks previous configurations.
+Added export presets.
 
 # v0.2.0
 Added support for sending batch renders to review. Updated cut support.
