@@ -23,7 +23,7 @@ In addition to the description, you can also select which output data format you
 
 Once you click the submit button, a number of things will happen straight away:
 
-- Shots and Tasks will be created in Shotgun. The tasks to associate with new Shots is configurable via a Task template setting to make it quick and painless to create consistent tasks for all new shots. The shots will be parented under a sequence by default, but this is also configurable and if you are working with Scenes or Episodes, it is possible to reconfigure the exporter to work with these instead.
+- Shots and Tasks will be created in Shotgun. The list of tasks to associate with each new Shot that gets created is configurable via a Task template setting to make it quick and painless to create consistent structures. The shots will be parented under a sequence by default, but this is also configurable and if you are working with Scenes or Episodes, it is possible to reconfigure the exporter to work with these instead.
 
 - Once Shotgun contains the right data, folders will be created on disk using the standard folder creation mechanism. This ensures that the project can be kick-started with a set of consistent folders for all shots that are being created.
 
