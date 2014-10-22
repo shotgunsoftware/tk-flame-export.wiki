@@ -1,4 +1,4 @@
-The Shotgun Flame Submit app helps kickstart your project!
+The Shotgun Flame Export App helps kickstart your project!
 
 Once you have created an initial conform in Flame, the Shot Exporter can help you quickly
 generate content in Shotgun, render out plates to disk and send content to review.
