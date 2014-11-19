@@ -4,9 +4,6 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.0.3
-Improved UI feedback when creating shots.
-
-# v1.0.3
 Added improved UI feedback when creating new shots in Shotgun.
 
 # v1.0.2
