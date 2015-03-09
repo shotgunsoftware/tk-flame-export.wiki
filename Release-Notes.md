@@ -3,6 +3,34 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.4
+Polish and bug fixes.
+
+# v1.3.3
+Minor tweaks and adjustments.
+
+# v1.3.2
+Test release only. Improved transcoding options.
+
+# v1.2.1
+Misc. performance improvements.
+
+*Details:*
+
+- Video media is scaled down to 720 (or whatever suitable resolution is closest) prior to quicktime generation and upload to Shotgun.
+- Shot update checks are done as single call
+- Shot creation is done as a single call
+- Improved UI progress feedback for folder creation
+- Cut changes and version creation is done in the foreground, as single call
+- Publishes are done as the first bg job after the export media, all in a single pass
+- Quicktime generation happens in separate bg jobs as the last thing in the workflow
+- Improved back burner job names.
+- General renaming and code cleanup.
+
+
+# v1.2.0
+Several optimizations and improvements. QA Release only, not intended for general use.
+
 # v1.1.0
 Improved frame range matching. Suppressed compatibility warning messages.
 
@@ -24,6 +52,12 @@ First official version of the Flame exporter.
 This resolves a couple of smaller issues that were found in previous (pre-1.0) versions of the app:
 - Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
 - Fixed issues with PySide when running jobs on the backburner queue.
+
+
+
+
+
+
 
 
 
