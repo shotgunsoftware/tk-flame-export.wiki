@@ -3,14 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.3.4
-Polish and bug fixes.
+# v1.3.5
+Improvements to transcoding and quicktime generation.
 
-# v1.3.3
-Minor tweaks and adjustments.
+*Details:*
 
-# v1.3.2
-Test release only. Improved transcoding options.
+- Added support for local quicktime generation
+- Tweaked default resolution and transcoding parameters for uploaded quicktimes
+- Ability to turn off quicktime uploads
+- Ability to customize which version of ffmpeg that is used for transcoding. This is an expert
+  option and for more information, please see the engine documentation.
+- Ability to upload quicktimes to Shotgun in a way which bypasses server side transcoding.
 
 # v1.2.1
 Misc. performance improvements.
