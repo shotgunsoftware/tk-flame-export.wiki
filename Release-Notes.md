@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+FPS data is now embedded into transcoded quicktimes.
+
 # v1.3.5
 Improvements to transcoding and quicktime generation.
 
@@ -55,6 +58,8 @@ First official version of the Flame exporter.
 This resolves a couple of smaller issues that were found in previous (pre-1.0) versions of the app:
 - Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
 - Fixed issues with PySide when running jobs on the backburner queue.
+
+
 
 
 
