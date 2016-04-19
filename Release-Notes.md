@@ -4,6 +4,41 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.7.0
+**2016-Apr-19**
+
+Added improved Cut support.
+
+*Details:*
+
+This adds support for the new shotgun cut schema integration.
+
+- When running the export, a new cut entity with associated cut
+  items is created every time. The revision number for the cut gets
+  bumped every time. On older versions of Shotgun, this is skipped.
+- Cut type is configurable via the app configuration. Cut name is
+  based on the sequence name.
+- Export now correctly supports handles for versions of flame that
+  emit handle related metadata. This was previously a problem if
+  say 10 frame handles were requested from Flame but there was not
+  enough media to generate a 10 frame handle for a segment -
+  previously, the 10 frame handle length was assumed, now shotgun
+  correctly stores the handle length.
+- Lots of code cleanup and refactor to make the structure clearer
+  and more decoupled.
+- Time code data is now generated and supports both NDF and DF modes.
+  Time codes are pushed into shotgun using SMPTE/Avid standard,
+  e.g. HH:MM:SS;FF for DF and HH:MM:SS:FF for NDF.
+- Collating no longer happens - each shot is determined based on the
+  lowest occurrence of the Shot in the timeline stack. Cut items are
+  generated based on this plate layer in the timeline. Moving
+  segments around in element layers above the base layer will not
+  affect the cut, (however versions are generated in Shotgun for
+  all segments). This is different from before, where the length of
+  each shot length was incorrectly computed as an union of all segments
+  belonging to that Shot.
+
+
+# v1.7.0
 **2016-April-19**
 
 This adds support for the new shotgun cut schema.
@@ -108,6 +143,8 @@ First official version of the Flame exporter.
 This resolves a couple of smaller issues that were found in previous (pre-1.0) versions of the app:
 - Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
 - Fixed issues with PySide when running jobs on the backburner queue.
+
+
 
 
 
