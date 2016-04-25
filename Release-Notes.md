@@ -27,7 +27,7 @@ This adds support for the new shotgun cut schema integration.
   and more decoupled.
 - Time code data is now generated and supports both NDF and DF modes.
   Time codes are pushed into shotgun using SMPTE/Avid standard,
-  e.g. HH:MM:SS;FF for DF and HH:MM:SS:FF for NDF.
+  e.g. `HH:MM:SS;FF` for DF and `HH:MM:SS:FF` for NDF.
 - Collating no longer happens - each shot is determined based on the
   lowest occurrence of the Shot in the timeline stack. Cut items are
   generated based on this plate layer in the timeline. Moving
