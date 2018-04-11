@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.11
+**2018-Apr-11**
+
+Use Flames in out specified int he python hooks to define cut in out
+
 # v1.7.10
 **2017-Dec-14**
 
@@ -169,6 +174,8 @@ First official version of the Flame exporter.
 This resolves a couple of smaller issues that were found in previous (pre-1.0) versions of the app:
 - Cut tail values are now correct in shotgun (previously off by one due to flame exclusive frame out points)
 - Fixed issues with PySide when running jobs on the backburner queue.
+
+
 
 
 
